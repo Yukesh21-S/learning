@@ -1,0 +1,14 @@
+fastapi==0.115.2
+uvicorn[standard]==0.30.6
+SQLAlchemy==2.0.34
+pydantic==2.8.2
+pydantic-settings==2.4.0
+alembic==1.13.2
+pandas==2.2.3
+numpy==2.1.2
+scikit-learn==1.5.2
+joblib==1.4.2
+requests==2.32.3
+python-dateutil==2.9.0.post0
+python-multipart==0.0.9
+orjson==3.10.7
